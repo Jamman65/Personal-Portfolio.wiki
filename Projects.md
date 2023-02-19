@@ -1,5 +1,5 @@
 # Project Management
-Within all of my successful projects, I have made sure to precisely plan out all of the tasks and milestones that need to be completed within a specific timeframe depending on the deadline set out by the client. I planned out all of the tasks using the agile methodology which involves creating a list of sprints that include all of the tasks to develop all of the required features within my projects. 
+Within all of my successful projects, I made sure to precisely plan out all of the tasks and milestones that need to be completed within a specific timeframe depending on the deadline set out by the client. I planned out all of the tasks using the agile methodology which involves creating a list of sprints that include all of the tasks to develop all of the required features within my projects. 
 
 After each sprint, I would make sure to meet with the client to show them a prototype of the project to ensure that they are satisfied with how the project is progressing and if they have any improvements or changes. All of these tasks would be categorised in terms of priority based on the requirements of the project and high-priority tasks would always be completed first to ensure the project meets the predefined deadline.
 
