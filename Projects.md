@@ -12,3 +12,5 @@ I have led a successful team project where the goal was to create a 2D platforme
 I also was in charge of programming all of the features and mechanics within the game such as, scripting using C# to implement and develop a movement system for the player, inventory system, enemies, items, level progression and a boss fight at the end of the game. This team project vastly enhanced my skills in game development from agile project planning to C# experience.
 
 # Personal Project
+I am currently developing my own solo project where I have challenged myself to test and prove my skills within Unity using C# to implement features such as reactive AI systems, combat systems, inventory, HUD, weapons with multiple attack styles, equipment and challenging gameplay for each player.
+
