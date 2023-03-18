@@ -15,8 +15,10 @@ I also was in charge of programming all of the features and mechanics within the
 
 ## Team Project Plan
 
-# Personal Project
-I am currently developing my own solo project where I have challenged myself to test and prove my skills within Unity using C# to implement features such as reactive AI systems, combat systems, inventory, HUD, weapons with multiple attack styles, equipment and challenging gameplay for each player
+# Personal Project (Knights & Nightmares)
+I am currently developing my own solo project where I have challenged myself to test and prove my skills within Unity using C# to implement features such as reactive AI systems, combat systems, inventory, HUD, weapons with multiple attack styles, equipment and challenging gameplay for each player. 
+
+The main aim of this project was to create a game that provides players with a challenging experience throughout the game while also being fair to the player.
 
 Throughout this project I have made sure to plan out my project in separate sprints using my project management skills in order for the final product to contain all of the necessary features listed above. This included planning out each task with a specified deadline to monitor the success of the project and after each sprint I tested the current features within a prototype to ensure all of the outlined requirements are being met. 
 
