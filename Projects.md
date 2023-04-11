@@ -8,15 +8,17 @@ Creating projects using this methodology has vastly increased my efficiency, tim
 # Personal Project (Knights & Nightmares)
 I am currently developing my own solo project where I have challenged myself to test and prove my skills within Unity using C# to implement and develop features such as: 
 
-* Reactive AI Systems 
+* Reactive AI Systems (State Machines)
 * Combat Systems
 * Inventory System
 * HUD
-* Weapons with multiple attack styles 
+* Weapons with multiple attack styles and fully equipped with animations to match the specific weapon
+* Fully animated player and enemy models
 * Equipment with defence bonuses
 * Challenging gameplay for each player
 * Levelling Up System to increase player stats
 * Challenging Boss battle with two phases
+
 
 The main aim of this project was to create a game that provides players with a challenging experience throughout the game while also being fair to the player.
 
