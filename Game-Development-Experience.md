@@ -19,13 +19,16 @@ These AI techniques are very useful to develop realistic AI behaviour, for examp
 
 Below is an example of a Goal Orientated Action Protocol system that I have successfully implemented within my own project. GOAP is best suited to instruct an AI to reach a specific goal by completing actions in the order of priority set out by the developer to reach the final goal by completing all the predefined actions.
 
-![GOAP within Unity](https://prnt.sc/Yz2lr1XSokOn)
+![goap](https://user-images.githubusercontent.com/71873396/231200958-e520e87e-bb38-457a-8ffa-03b3173cfc17.png)
 
 
 
+![goap2 (2)](https://user-images.githubusercontent.com/71873396/231202166-7628662c-92f0-48cb-8ad9-d59eddae4ae2.png)
 
 
+![goap2](https://user-images.githubusercontent.com/71873396/231202236-57576503-f9c2-4a25-9fab-acdad2d4d81b.png)
 
+![goap4](https://user-images.githubusercontent.com/71873396/231202294-0ccd1c06-750c-42f1-ab9a-2b96f3cbcc39.png)
 
 
 
