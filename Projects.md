@@ -10,9 +10,18 @@ I am currently developing my own solo project where I have challenged myself to 
 
 The main aim of this project was to create a game that provides players with a challenging experience throughout the game while also being fair to the player.
 
-Throughout this project I have made sure to plan out my project in separate sprints using my project management skills in order for the final product to contain all of the necessary features listed above. This included planning out each task with a specified deadline to monitor the success of the project and after each sprint I tested the current features within a prototype to ensure all of the outlined requirements are being met. 
+Throughout this project, I have made sure to plan out my project in separate sprints using my project management skills in order for the final product to contain all of the necessary features listed above. This included planning out each task with a specified deadline to monitor the success of the project and after each sprint I tested the current features within a prototype to ensure all of the outlined requirements are being met. 
 
 ## Personal Project Screenshots
+
+![Screenshot_13](https://user-images.githubusercontent.com/71873396/231218712-7a9e50ee-78e9-4c0a-8f51-8a0cc1195186.png)
+
+![Screenshot_14](https://user-images.githubusercontent.com/71873396/231219431-f45e73c2-d251-4119-b5fd-d364e46289d8.png)
+
+![Screenshot_15](https://user-images.githubusercontent.com/71873396/231221602-ba1774d7-1ae7-4fa1-8879-cee70109fd4a.png)
+
+![Screenshot_16](https://user-images.githubusercontent.com/71873396/231221867-ca82f5ff-2d4f-4d6a-b552-c130312dd669.png)
+
 
 ## Personal Project Plan
 
