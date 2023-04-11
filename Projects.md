@@ -24,8 +24,7 @@ I have led a successful team project where the goal was to create a 2D platforme
 I also was in charge of programming all of the features and mechanics within the game such as, scripting using C# to implement and develop a movement system for the player, inventory system, enemies, items, level progression and a boss fight at the end of the game. This team project vastly enhanced my skills in game development from agile project planning to C# experience.
 
 ## Team Project Screenshots 
-![Screenshot_9](https://user-images.githubusercontent.com/71873396/231206477-a4bee5ce-80bb-4d5d-93a7-d7d328bf8fcd.png)
-![Screenshot_10](https://user-images.githubusercontent.com/71873396/231206860-ad340b9a-352c-4a52-9d23-502f540ccab2.png)
+![Screenshot_9](https://user-images.githubusercontent.com/71873396/231206477-a4bee5ce-80bb-4d5d-93a7-d7d328bf8fcd.png)![Screenshot_10](https://user-images.githubusercontent.com/71873396/231206860-ad340b9a-352c-4a52-9d23-502f540ccab2.png)
 
 
 ![Screenshot_11](https://user-images.githubusercontent.com/71873396/231214411-5c6522aa-6b96-45d4-833d-d3b1680f2941.png)
