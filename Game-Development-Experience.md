@@ -14,6 +14,12 @@ I have developed and implemented multiple AI techniques within all of my project
 
 These AI techniques are very useful to develop realistic AI behaviour, for example, I have used state machines to control each action of the AI within the game based on the conditions within the environment such as dodging/blocking if the player is about to attack or performing a counter-attack. Each state is transitioned to depending on the player's actions towards each specific AI since bosses and more advanced enemies will have more complex state machines. State machines are perfect for reactive and fast-paced AI systems.
 
+[State machine scripts developed for my personal project](https://github.com/Jamman65/Game-Dev-Portfolio/tree/main/Personal%20project%202/Assets/Scripts/States)
+
+
+![Behaviour Tree drawio (2)](https://user-images.githubusercontent.com/71873396/231205095-b06e3010-3910-40fb-9d56-0f89c9251b33.png)
+
+
 
 ## Example of GOAP System
 
