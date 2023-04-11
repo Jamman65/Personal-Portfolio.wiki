@@ -17,7 +17,6 @@ These AI techniques are very useful to develop realistic AI behaviour, for examp
 [State machine scripts developed for my personal project](https://github.com/Jamman65/Game-Dev-Portfolio/tree/main/Personal%20project%202/Assets/Scripts/States)
 
 
-![Behaviour Tree drawio (2)](https://user-images.githubusercontent.com/71873396/231205095-b06e3010-3910-40fb-9d56-0f89c9251b33.png)
 
 
 
