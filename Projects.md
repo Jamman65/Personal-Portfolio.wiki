@@ -5,16 +5,6 @@ After each sprint, I would make sure to meet with the client to show them a prot
 
 Creating projects using this methodology has vastly increased my efficiency, time management and leadership skills since all of the tasks can be monitored and any task can be changed at any point within the project depending on the time capacity.
 
-# Team Project
-
-I have led a successful team project where the goal was to create a 2D platformer with five different levels. My role in the team was Project Manager and this involved creating the agile plan for the project, planning out the duration of each sprint/tasks in the project, and monitoring all the other team members to ensure that tasks are completed on time and meet the standards set out by the client.
-
-I also was in charge of programming all of the features and mechanics within the game such as, scripting using C# to implement and develop a movement system for the player, inventory system, enemies, items, level progression and a boss fight at the end of the game. This team project vastly enhanced my skills in game development from agile project planning to C# experience.
-
-## Team Project Screenshots 
-
-## Team Project Plan
-
 # Personal Project (Knights & Nightmares)
 I am currently developing my own solo project where I have challenged myself to test and prove my skills within Unity using C# to implement features such as reactive AI systems, combat systems, inventory, HUD, weapons with multiple attack styles, equipment and challenging gameplay for each player. 
 
@@ -25,4 +15,26 @@ Throughout this project I have made sure to plan out my project in separate spri
 ## Personal Project Screenshots
 
 ## Personal Project Plan
+
+
+# Team Project
+
+I have led a successful team project where the goal was to create a 2D platformer with five different levels. My role in the team was Project Manager and this involved creating the agile plan for the project, planning out the duration of each sprint/tasks in the project, and monitoring all the other team members to ensure that tasks are completed on time and meet the standards set out by the client.
+
+I also was in charge of programming all of the features and mechanics within the game such as, scripting using C# to implement and develop a movement system for the player, inventory system, enemies, items, level progression and a boss fight at the end of the game. This team project vastly enhanced my skills in game development from agile project planning to C# experience.
+
+## Team Project Screenshots 
+![Screenshot_9](https://user-images.githubusercontent.com/71873396/231206477-a4bee5ce-80bb-4d5d-93a7-d7d328bf8fcd.png)
+![Screenshot_10](https://user-images.githubusercontent.com/71873396/231206860-ad340b9a-352c-4a52-9d23-502f540ccab2.png)
+
+
+![Screenshot_11](https://user-images.githubusercontent.com/71873396/231214411-5c6522aa-6b96-45d4-833d-d3b1680f2941.png)
+
+
+
+
+
+
+
+
 
