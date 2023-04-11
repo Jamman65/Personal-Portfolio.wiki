@@ -14,14 +14,14 @@ I have developed and implemented multiple AI techniques within all of my project
 
 These AI techniques are very useful to develop realistic AI behaviour, for example, I have used state machines to control each action of the AI within the game based on the conditions within the environment such as dodging/blocking if the player is about to attack or performing a counter-attack. Each state is transitioned to depending on the player's actions towards each specific AI since bosses and more advanced enemies will have more complex state machines. State machines are perfect for reactive and fast-paced AI systems.
 
-## Example of HTN System 
-
-Below is an example of a Hierarchical Task Network that I have successfully implemented within my own project. HTN is best suited for complex systems where the world state and goals are known in advance and the AI needs to plan a list of actions to achieve a specific goal after all of the tasks have been completed.
-
 
 ## Example of GOAP System
 
 Below is an example of a Goal Orientated Action Protocol system that I have successfully implemented within my own project. GOAP is best suited to instruct an AI to reach a specific goal by completing actions in the order of priority set out by the developer to reach the final goal by completing all the predefined actions.
+
+![GOAP within Unity](https://prnt.sc/Yz2lr1XSokOn)
+
+
 
 
 
