@@ -22,7 +22,18 @@ These AI techniques are very useful to develop realistic AI behaviour, for examp
 
 ## Example of GOAP System
 
-Below is an example of a Goal Orientated Action Protocol system that I have successfully implemented within my own project. GOAP is best suited to instruct an AI to reach a specific goal by completing actions in the order of priority set out by the developer to reach the final goal by completing all the predefined actions.
+Below is an example of a Goal Orientated Action Protocol system that I have successfully implemented within my own project, where the AI is instructed to  complete a list of actions within a GOAP plan such as:
+
+* Finding and equipping a sword and shield within the scene
+* Traversing through the environment to find the player with the use of Navmesh
+* Performing a dodge action when the player attacks the AI
+* If the player performs a heavy attack then the AI will block the attack using its Shield
+* Once the AI finds an opening where the player is not attacking then the AI will perform an attack and inflict damage towards the player
+* After all the actions have been completed the GOAP Plan will finish.
+
+
+
+GOAP is best suited to instruct an AI to reach a specific goal by completing actions in the order of priority set out by the developer to reach the final goal by completing all the predefined actions.
 
 ![goap](https://user-images.githubusercontent.com/71873396/231200958-e520e87e-bb38-457a-8ffa-03b3173cfc17.png)
 
