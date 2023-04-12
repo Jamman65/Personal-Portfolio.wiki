@@ -46,5 +46,14 @@ GOAP is best suited to instruct an AI to reach a specific goal by completing act
 
 ![goap4](https://user-images.githubusercontent.com/71873396/231202294-0ccd1c06-750c-42f1-ab9a-2b96f3cbcc39.png)
 
+![Screenshot_19](https://user-images.githubusercontent.com/71873396/231443439-c1231337-3073-4c55-b1dc-bc88ac573b6e.png)
+
+
+![Screenshot_20](https://user-images.githubusercontent.com/71873396/231443621-64d410d3-841a-44df-a8de-e93a763e0472.png)
+
+![Screenshot_21](https://user-images.githubusercontent.com/71873396/231443643-29407306-09df-40d0-81c0-3edcac8aa677.png)
+
+
+
 
 
