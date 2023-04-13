@@ -35,6 +35,9 @@ Below is an example of a Goal Orientated Action Protocol system that I have succ
 
 GOAP is best suited to instruct an AI to reach a specific goal by completing actions in the order of priority set out by the developer to reach the final goal by completing all the predefined actions.
 
+[GOAP Scripts](https://github.com/Jamman65/Game-Dev-Portfolio/tree/main/Personal%20project%202/Assets/GOAP%20Scripts/GOAP)
+
+
 ![goap](https://user-images.githubusercontent.com/71873396/231200958-e520e87e-bb38-457a-8ffa-03b3173cfc17.png)
 
 
