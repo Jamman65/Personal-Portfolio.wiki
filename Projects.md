@@ -24,6 +24,8 @@ The main aim of this project was to create a game that provides players with a c
 
 Throughout this project, I have made sure to plan out my project in separate sprints using my project management skills in order for the final product to contain all of the necessary features listed above. This included planning out each task with a specified deadline to monitor the success of the project and after each sprint I tested the current features within a prototype to ensure all of the outlined requirements are being met. 
 
+[Personal Project Files](https://github.com/Jamman65/Game-Dev-Portfolio)
+
 ## Personal Project Screenshots
 
 ![Screenshot_13](https://user-images.githubusercontent.com/71873396/231218712-7a9e50ee-78e9-4c0a-8f51-8a0cc1195186.png)
