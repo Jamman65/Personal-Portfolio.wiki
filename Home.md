@@ -7,6 +7,7 @@ Welcome to my Game Development Portfolio, my name is James and I am currently at
 * Developing systems for AI to react realistically to the player such as Behaviour Trees and State Machines 
 * Unity/Unreal experience
 * Project management skills learned from my personal and team projects.
+* My Own personal project (Knights & Nightmares) which shows off all of my game development skills
 * Game Engine Development
 
 This portfolio will show all the experience I have gained throughout my 3 years of games development and the projects I have created.
