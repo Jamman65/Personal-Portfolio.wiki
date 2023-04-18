@@ -10,7 +10,7 @@ Welcome to my Game Development Portfolio, my name is James and I am currently at
 * My Own personal project (Knights & Nightmares) which shows off all of my game development skills
 * Game Engine Development
 
-This portfolio will show all the experience I have gained throughout my 3 years of games development and the projects I have created.
+This portfolio demonstrates all of the experience I have gained throughout my 3 years of games development and the projects I have created.
 
 [Coding Experience](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Coding-Experience)
 
