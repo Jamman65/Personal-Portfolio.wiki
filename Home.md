@@ -12,8 +12,8 @@ Welcome to my Game Development Portfolio, my name is James and I am currently at
 
 This portfolio demonstrates all of the experience I have gained throughout my 3 years of games development and the projects I have created.
 
-[Coding Experience](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Coding-Experience)
+### [Coding Experience](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Coding-Experience)
 
-[Game Development Experience](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Game-Development-Experience)
+### [Game Development Experience](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Game-Development-Experience)
 
-[My Projects](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Projects)
+### [My Projects](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Projects)
