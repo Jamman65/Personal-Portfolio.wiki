@@ -26,15 +26,43 @@ Throughout this project, I have made sure to plan out my project in separate spr
 
 [Personal Project Files](https://github.com/Jamman65/Game-Dev-Portfolio)
 
-## Personal Project Screenshots
+
+# Personal Project Screenshots
+
+
+![Screenshot_26](https://user-images.githubusercontent.com/71873396/236304737-d04756f5-0058-4f6c-a6fb-be05b9a98e1e.png)
+
+![Screenshot_27](https://user-images.githubusercontent.com/71873396/236304971-e4e5ef07-3f9a-4b17-a145-588ac0a80a79.png)
+
 
 ![Screenshot_13](https://user-images.githubusercontent.com/71873396/231218712-7a9e50ee-78e9-4c0a-8f51-8a0cc1195186.png)
 
 ![Screenshot_14](https://user-images.githubusercontent.com/71873396/231219431-f45e73c2-d251-4119-b5fd-d364e46289d8.png)
 
+![Screenshot_32](https://user-images.githubusercontent.com/71873396/236309228-a3f272eb-f130-4fea-9e16-20c905e5070a.png)
+
+![Screenshot_33](https://user-images.githubusercontent.com/71873396/236309246-3058cd16-eb1c-4860-9534-77e145634252.png)
+
+![Screenshot_35](https://user-images.githubusercontent.com/71873396/236319544-5ae620ae-c6da-4d59-97e4-10ff51b565cf.png)
+
+
+
 ![Screenshot_15](https://user-images.githubusercontent.com/71873396/231221602-ba1774d7-1ae7-4fa1-8879-cee70109fd4a.png)
 
-![Screenshot_16](https://user-images.githubusercontent.com/71873396/231221867-ca82f5ff-2d4f-4d6a-b552-c130312dd669.png)
+
+![Screenshot_29](https://user-images.githubusercontent.com/71873396/236304558-c0326810-4e2f-48f1-a4e7-fd842b755b5f.png)
+
+
+![Screenshot_30](https://user-images.githubusercontent.com/71873396/236306080-1362bafe-9a07-4d5b-986f-7933a7cca401.png)
+
+
+![Screenshot_31](https://user-images.githubusercontent.com/71873396/236306452-ba7eb41d-3ab8-45e0-8aa2-84d26a2b0317.png)
+
+
+
+
+
+
 
 
 ## Personal Project Plan
