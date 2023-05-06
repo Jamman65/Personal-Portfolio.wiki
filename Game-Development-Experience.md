@@ -9,7 +9,7 @@ Specific animation principles that I have implemented into my own animations to 
 
 
 
-[Link to all of the C# scripts that I have developed for my personal project](https://github.com/Jamman65/Game-Dev-Portfolio/tree/main/Personal%20project%202/Assets/Scripts)
+
 
 
 
