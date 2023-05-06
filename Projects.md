@@ -26,6 +26,7 @@ Throughout this project, I have made sure to plan out my project in separate spr
 
 I have developed and implemented a fully functioning state machine for the enemies which allows them to react to the player's actions within the game. This consists of an Ambush state where the enemy will wake up and ambush the player when they are close, then transition to their pursue state where they chase the player until they are in attack range which then instructs the enemy to transition to the attack state and perform an attack on the player. Some of the enemies within the game have states where they can dodge the player's attacks, block attacks, parry attacks and backstab the player, all of these are calculated based on a random chance of probability whether the enemy will perform their specific action (Dodge, Parry, Block).
 
+
 All of the scripts that I have developed for this project can be found here:
 [Personal Project Files](https://github.com/Jamman65/Game-Dev-Portfolio)
 
