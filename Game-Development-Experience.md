@@ -15,7 +15,7 @@ Specific animation principles that I have implemented into my own animations to 
 
 
 
-## Game Engine Development
+
 
 ## AI Techniques/Coding Techniques
 I have developed and implemented multiple AI techniques within all of my projects to produce a realistic and challenging experience for all players depending on the difficulty using behaviour trees, Hierarchical Task Networks(HTN), Goal-Oriented Action Planning (GOAP) and State Machines to control the behaviour of the AI within my games. I have coded and scripted all of these techniques within Unity using C#
