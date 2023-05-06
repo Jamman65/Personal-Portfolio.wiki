@@ -7,5 +7,3 @@ The main projects where my C# experience has been tested and proven are within m
 
 
 
-# C++ Experience
-I am currently creating a project in Unreal Engine using C++ to successfully develop an RPG game including all of the features that are currently implemented into my personal project to test and improve my game development skills with C++. Each feature will be developed using the blueprint system which I am currently researching and learning to enhance all of my game development skills and branch out my options for developing games in Unreal Engine rather than only using Unity for my projects.
