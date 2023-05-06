@@ -7,6 +7,14 @@ Specific animation principles that I have implemented into my own animations to 
 * CAT Rigging - This involved skinning the character to a rigging mechanism within 3DS Max to allow the character to be animated by moving the bones of the CAT rig, this also involved a lot of fine-tuning to skin the character correctly and ensure that there were no major weighting issues within the final animations.
 * Face Rigging - Face Rig development allowed me to learn how to create a different facial expression and animation for each sound within the dialogue. In my animation unit, it required me to create 12 different facial animations in order for the dialogue to perform realistically and key-frame each animation at the precise point of each specific word.
 
+
+
+[Link to all of the C# scripts that I have developed for my personal project](https://github.com/Jamman65/Game-Dev-Portfolio/tree/main/Personal%20project%202/Assets/Scripts)
+
+
+
+
+
 ## Game Engine Development
 
 ## AI Techniques/Coding Techniques
