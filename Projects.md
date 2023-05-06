@@ -1,5 +1,5 @@
 # Project Management
-Within all of my successful projects, I made sure to precisely plan out all of the tasks and milestones that need to be completed within a specific timeframe depending on the deadline set out by the client. I planned out all of the tasks using the agile methodology which involves creating a list of sprints that include all of the tasks to develop all of the required features within my projects. 
+Within all of my successful projects, I made sure to precisely plan out all of the tasks and milestones that needed to be completed within a specific timeframe depending on the deadline set out by the client. I planned out all of the tasks using the agile methodology which involves creating a list of sprints that include all of the tasks to develop all of the required features within my projects. 
 
 After each sprint, I would make sure to meet with the client to show them a prototype of the project to ensure that they are satisfied with how the project is progressing and if they have any improvements or changes. All of these tasks are categorised in terms of priority based on the requirements of the project and high-priority tasks would always be completed first to ensure the project meets the predefined deadline.
 
@@ -22,7 +22,9 @@ I am currently developing my own solo project where I have challenged myself to 
 
 The main aim of this project was to create a game that provides players with a challenging experience throughout the game while also being fair to the player.
 
-Throughout this project, I have made sure to plan out my project in separate sprints using my project management skills in order for the final product to contain all of the necessary features listed above. This included planning out each task with a specified deadline to monitor the success of the project and after each sprint I tested the current features within a prototype to ensure all of the outlined requirements are being met. 
+Throughout this project, I have made sure to plan out my project in separate sprints using my project management skills in order for the final product to contain all of the necessary features listed above. This included planning out each task with a specified deadline to monitor the success of the project and after each sprint I tested the current features within a prototype to ensure all of the outlined requirements were being met. 
+
+I have developed and implemented a fully functioning state machine for the enemies which allows them to react to the player's actions within the game. This consists of an Ambush state where the enemy will wake up and ambush the player when they are close, then transition to their pursue state where they chase the player until they are in attack range which then instructs the enemy to transition to the attack state and perform an attack on the player. Some of the enemies within the game have states where they can dodge the player's attacks, block attacks, parry attacks and backstab the player, all of these are calculated based on a random chance of probability whether the enemy will perform their specific action (Dodge, Parry, Block).
 
 [Personal Project Files](https://github.com/Jamman65/Game-Dev-Portfolio)
 
@@ -70,7 +72,7 @@ Throughout this project, I have made sure to plan out my project in separate spr
 
 # Team Project
 
-I have led a successful team project where the goal was to create a 2D platformer with five different levels. My role in the team was Project Manager and this involved creating the agile plan for the project, planning out the duration of each sprint/tasks in the project, and monitoring all the other team members to ensure that tasks are completed on time and meet the standards set out by the client.
+I have led a successful team project where the goal was to create a 2D platformer with five different levels. My role in the team was Project Manager and this involved creating the agile plan for the project, planning out the duration of each sprint/tasks in the project, and monitoring all the other team members to ensure that tasks were completed on time and meet the standards set out by the client. During the project, there were regular meetings with the client to make sure the features that were being developed met the requirements and if the client was satisfied with the project at its current point while suggesting any improvements or changes.
 
 I also was in charge of programming all of the features and mechanics within the game such as:
 
@@ -83,7 +85,7 @@ I also was in charge of programming all of the features and mechanics within the
 * Level Progression  
 * A final boss fight at the end of the game. 
 
-Developing all of this functionality within the team project vastly enhanced my skills in game development from agile project planning to C# experience.
+Since I was in charge of developing all the scripts for the game I had to make sure all the functionality and features that the client had requested from our team were working as intended. This required a lot of thorough testing to ensure there were no major bugs within the game before the deadline. Developing and implementing this game within our team helped me gain a lot of valuable experience from great teamwork to agile project management and overall enhancing my game development skills.
 
 ## Team Project Screenshots 
 ![Screenshot_9](https://user-images.githubusercontent.com/71873396/231206477-a4bee5ce-80bb-4d5d-93a7-d7d328bf8fcd.png)![Screenshot_10](https://user-images.githubusercontent.com/71873396/231206860-ad340b9a-352c-4a52-9d23-502f540ccab2.png)
