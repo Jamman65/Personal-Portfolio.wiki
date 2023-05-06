@@ -78,10 +78,12 @@ I also was in charge of programming all of the features and mechanics within the
 * Inventory System 
 * Enemies
 * Items
+* Player movement
+* Various Player attacks and animations
 * Level Progression  
 * A final boss fight at the end of the game. 
 
-From developing all of this functionality the team project vastly enhanced my skills in game development from agile project planning to C# experience.
+Developing all of this functionality within the team project vastly enhanced my skills in game development from agile project planning to C# experience.
 
 ## Team Project Screenshots 
 ![Screenshot_9](https://user-images.githubusercontent.com/71873396/231206477-a4bee5ce-80bb-4d5d-93a7-d7d328bf8fcd.png)![Screenshot_10](https://user-images.githubusercontent.com/71873396/231206860-ad340b9a-352c-4a52-9d23-502f540ccab2.png)
