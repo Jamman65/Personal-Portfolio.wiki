@@ -70,6 +70,12 @@ All of the scripts that I have developed for this project can be found here:
 
 
 ## Personal Project Plan
+Below is a screenshot of the project plan that I created for Knights & Nightmares which planned out all of the tasks that needed to be completed in separate sprints to ensure there was enough time for all of the required features to be developed by the deadline. Throughout this project, I have tested all of the features and functionality to make sure that they all function as intended and are developed to a good standard. Each Sprint was completed on time before the deadline with no major bugs occurring throughout the project. All of the tasks were completed in an order of priority where I made sure to prioritise the key features first such as the advanced combat system and AI over other low-priority features otherwise the project could have fallen behind on time management.
+
+
+![Screenshot_26](https://user-images.githubusercontent.com/71873396/236636386-51829179-8bd4-4aa1-bdd7-c16056000932.png)
+
+
 
 
 # Team Project
