@@ -1,6 +1,6 @@
 # Introduction To Portfolio
 
-Welcome to my Game Development Portfolio, my name is James and I am currently at university studying for a degree in game development. I have been developing and creating my own game projects for 3 years now which has provided me with a lot of valuable experience such as: 
+Welcome to my Game Development Portfolio, my name is James and I have just finished studying for my degree in Game Development at University. I have been developing and creating my own game projects for 3 years now which has provided me with a lot of valuable experience such as: 
 
 * C#/C++ Scripting 
 * Character Animation
