@@ -61,7 +61,7 @@ I have designed and developed my own game engine over my university course which
 
 
 
-Below is a screenshot showing individual game objects being rendered within the game engine utilising colliders, materials, shaders, rigidbodys and physics. LUA scripts are also utilised to allow the character to move around the scene using a custom input manager script. 
+Below is a screenshot showing individual game objects being rendered within the game engine utilising colliders, materials, shaders, rigidbodys and physics. LUA scripts are also utilised to allow the character to move around the scene as well as using a custom input manager script. 
 
 ![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/f6e8728c-76cd-4069-a633-72bd0794829d)
 
