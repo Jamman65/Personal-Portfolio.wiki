@@ -5,16 +5,7 @@ Within my university course, I have learned a variety of techniques to animate c
 
 Specific animation principles that I have implemented into my own animations to use within my development:
 * CAT Rigging - This involved skinning the character to a rigging mechanism within 3DS Max to allow the character to be animated by moving the bones of the CAT rig, this also involved a lot of fine-tuning to skin the character correctly and ensure that there were no major weighting issues within the final animations.
-* Face Rigging - Face Rig development allowed me to learn how to create a different facial expression and animation for each sound within the dialogue. In my animation unit, it required me to create 12 different facial animations in order for the dialogue to perform realistically and key-frame each animation at the precise point of each specific word.
-
-
-
-
-
-
-
-
-
+* Face Rigging - Face Rig development taught me how to create a different facial expression and animation for each sound within the dialogue. In my animation unit, it required me to create 12 different facial animations in order for the dialogue to perform realistically and key-frame each animation at the precise point of each specific word.
 
 
 ## AI Techniques/Coding Techniques
@@ -64,6 +55,15 @@ GOAP is best suited to instruct an AI to reach a specific goal by completing act
 
 ![Screenshot_21](https://user-images.githubusercontent.com/71873396/231443643-29407306-09df-40d0-81c0-3edcac8aa677.png)
 
+
+## Game Engine Development (OpenGL & LUA)
+I have designed and developed my own game engine over my university course which was created using OpenGL and LUA scripts. All of the scripts and components for the game engine have been created from scratch such as functions that allow individual game objects to be created by the developer which is rendered within the scene, developers can utilise the game engine to create their own game objects with transforms, scripts, rigidbody, materials, physics and shaders. New users can add to the level script of the project to add individual objects into the scene with scripts attached, these scripts are controlled by LUA which allows the user to utilise all of the LUA libraries to create their own custom scripts that can add functionality to the game objects within the scene such as adding movement, rotation, AI, etc.
+
+
+
+Below is a screenshot showing individual game objects being rendered within the game engine utilising colliders, materials, shaders, rigidbodys and physics. LUA scripts are also utilised to allow the character to move around the scene using a custom input manager script. 
+
+![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/f6e8728c-76cd-4069-a633-72bd0794829d)
 
 
 
