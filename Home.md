@@ -9,6 +9,7 @@ Welcome to my Game Development Portfolio, my name is James and I have just finis
 * Project management skills learned from my personal and team projects.
 * My Own personal project (Knights & Nightmares) which shows off all of my game development skills
 * Game Engine Development
+* Data Structures & Algorithms (C++) 
 
 This portfolio demonstrates all of the experience I have gained throughout my 3 years of games development and the projects I have created.
 
