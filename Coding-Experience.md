@@ -1,3 +1,31 @@
+# ASP.NET C# Projects/Experience(HTML & CSS)
+Over the course of my software development experience, I have developed a number of projects to enhance my skills within ASP.NET and C# such as an Expense Tracker which allows users to track all of their expenses such as income and spending habits, the application allows users to, 
+
+* Create individual categories
+* Create new transactions
+* Add transactions to an interactive table
+* Edit or delete any categories/transactions that have been created
+* View all Income and expenses via interactive charts
+* The application automatically calculates all the incomes and expenses based on the user's input
+* All of the data is stored within an SQL Database even when the application is closed
+
+This project has been created using ASP.NET development within Visual Studio as well as utilising my HTML and CSS experience to create a fully-fledged expense tracker for users. All of the data that is created within the categories and transactions are stored within an SQL Database and updates the application accordingly. 
+
+![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/764bb301-c3a1-48e2-9bac-cc9c5325495b)
+
+![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/bd544153-bc83-4f54-b7b1-6db4a9b98066)
+
+![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/fbf468bb-7403-43fc-9ba6-a5fafc692941)
+
+![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/9864d743-3afb-4290-ac3e-4890117b72c0)
+
+
+![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/1b216d61-4eef-4aca-92d0-06b1346c6038)
+
+
+## SQL Database Experience
+
+
 # C# Experience
 Throughout the years of my university course and my own projects, I have used C# as my main language since a lot of my projects have been developed within the Unity game engine. I have successfully implemented and scripted a variety of techniques while using C# such as 
 
@@ -13,6 +41,9 @@ Throughout the years of my university course and my own projects, I have used C#
 The main projects where my C# experience has been tested and proven are within my team project since I was the lead programmer and project manager for the team which required me to ensure all the functionality and features met the requirements set out by the client and that they were satisfied with the final product, which required extensive testing for each functional requirement throughout the project. Also within my personal project, I have implemented all of the features listed above and more to successfully develop a game similar to Dark Souls to test and prove my coding skills with a fully-fledged combat system with multiple attacks for each weapon, realistic and challenging enemy AI and a final boss battle.
 
 [Link to all of the C# scripts that I have developed for my personal project](https://github.com/Jamman65/Game-Dev-Portfolio/tree/main/Personal%20project%202/Assets/Scripts)
+
+
+
 
 # C++ Experience
 Over the years I have utilised C++ programming to design and develop a number of applications within visual studio such as a retail application that allows customers to view a companies inventory of products, view individual categories, register a new account within the system, add specific products to their cart and purchase all of the chosen products at the checkout. Each script that has been created for this application has been developed using C++ and techniques that I have learned over my university course. This retail application uses techniques from my Data Structures & Algorithms unit such as Linked Lists, Hash Tables and Trees to allow the customer to add products to their cart from a table and view all the categories of each product.
