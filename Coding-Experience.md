@@ -53,7 +53,7 @@ The main projects where my C# experience has been tested and proven are within m
 
 
 
-# C++ Experience
+# C++ Experience (Data Structures & Algorithms)
 Over the years I have utilised C++ programming to design and develop a number of applications within visual studio such as a retail application that allows customers to view a companies inventory of products, view individual categories, register a new account within the system, add specific products to their cart and purchase all of the chosen products at the checkout. Each script that has been created for this application has been developed using C++ and techniques that I have learned over my university course. This retail application uses techniques from my Data Structures & Algorithms unit such as Linked Lists, Hash Tables and Trees to allow the customer to add products to their cart from a table and view all the categories of each product.
 
 I have also created a C++ application that allows customers to register a new account for an online ticket system that allows an individual customer to choose a specific show, select their seat from a virtual seating plan, choose which kind of ticket they would prefer, purchase their tickets and display all of the customer's details such as ticket and seat details. This application utilises a number of programming techniques such as
