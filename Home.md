@@ -13,7 +13,7 @@ Welcome to my Game Development Portfolio, my name is James and I have just finis
 * Game Engine Development
 * Data Structures & Algorithms (C++) 
 
-This portfolio demonstrates all of the experience I have gained throughout my 3 years of games development and the projects I have created.
+This portfolio demonstrates all of the experience I have gained throughout my 3 years of Game development/Software development and the projects I have created.
 
 ### [Coding Experience](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Coding-Experience)
 
