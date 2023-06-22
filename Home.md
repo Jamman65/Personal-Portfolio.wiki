@@ -2,16 +2,17 @@
 
 Welcome to my Game Development Portfolio, my name is James and I have just finished studying for my degree in Game Development at University. I have been developing and creating my own projects for 3 years now which has provided me with a lot of valuable experience such as: 
 
-* C#/C++ Scripting 
-* C# Asp.Net Development
-* SQL Database Experience
-* Character Animation
-* Developing systems for AI to react realistically to the player such as Behaviour Trees and State Machines 
-* Unity/Unreal experience
-* Project management skills learned from my personal and team projects.
-* My Own personal project (Knights & Nightmares) which shows off all of my game development skills
-* Game Engine Development
-* Data Structures & Algorithms (C++) 
+#### * C#/C++ Scripting 
+#### * C# Asp.Net Development
+#### * SQL Database Experience
+#### * Character Animation
+#### * Developing systems for AI to react realistically to the player such as Behaviour Trees and State Machines 
+#### * Unity/Unreal experience
+#### * Project management skills learned from my personal and team projects.
+#### * My Own personal project (Knights & Nightmares) which shows off all of my game development skills
+#### * Game Engine Development
+#### * Data Structures & Algorithms (C++) 
+
 
 This portfolio demonstrates all of the experience I have gained throughout my 3 years of Game development/Software development and the projects I have created.
 
