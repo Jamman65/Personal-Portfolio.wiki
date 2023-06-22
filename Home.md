@@ -16,7 +16,7 @@ Welcome to my Game Development Portfolio, my name is James and I have just finis
 
 This portfolio demonstrates all of the experience I have gained throughout my 3 years of Game development/Software development and the projects I have created.
 
-### [Coding Experience(C#,ASP.NET,C++,SQL)](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Coding-Experience)
+### [Coding Experience C#, ASP.NET, C++, SQL](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Coding-Experience)
 
 ### [Game Development Experience](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Game-Development-Experience)
 
