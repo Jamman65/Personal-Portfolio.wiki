@@ -21,3 +21,8 @@ This portfolio demonstrates all of the experience I have gained throughout my 3 
 ### [Game Development Experience](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Game-Development-Experience)
 
 ### [My Projects](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Projects)
+
+![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/764bb301-c3a1-48e2-9bac-cc9c5325495b)
+
+
+
