@@ -24,6 +24,14 @@ This project has been created using ASP.NET development within Visual Studio as 
 
 
 ## SQL Database Experience
+Within my ASP.NET Projects, I have made sure to develop an SQL database that stores all of the data accordingly as well as updating the data based on the user's input within the application. I have successfully connected an SQL database using Microsoft SQL Management Studio to connect to the desired ASP.NET Application. Any of the entries within the database tables can be edited or deleted upon the user's request. 
+
+### Categories Database (Expense Tracker)
+![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/25c6fd9b-e36e-431b-82b3-6d8271367f0f)
+
+### Transactions Database (Expense Tracker)
+![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/19b73a08-ae98-49af-9b40-8707d9e23475)
+
 
 
 # C# Experience
