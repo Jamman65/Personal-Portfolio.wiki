@@ -34,13 +34,13 @@ Within my ASP.NET Projects, I have made sure to develop an SQL database that sto
 
 
 
-# C# Experience
+# C# Experience(Game Development)
 Throughout the years of my university course and my own projects, I have used C# as my main language since a lot of my projects have been developed within the Unity game engine. I have successfully implemented and scripted a variety of techniques while using C# such as 
 
 
 * Realistic AI behaviour (State Machines)
 * Inventory systems with scriptable objects 
-* Levelling up system for the player 
+* Leveling up system for the player 
 * Advanced combat system for the player
 * Boss battles
 * User Interface
