@@ -54,7 +54,7 @@ The main projects where my C# experience has been tested and proven are within m
 
 Also within my personal project, I have implemented all of the features listed above and more to successfully develop a game similar to Dark Souls to test and prove my coding skills with a fully-fledged combat system with multiple attacks for each weapon, realistic and challenging enemy AI and a final boss battle.
 
-### [Link to all of the C# scripts that I have developed for my personal project](https://github.com/Jamman65/Game-Dev-Portfolio/tree/main/Personal%20project%202/Assets/Scripts)
+### [Link to all of the C# scripts that I have developed for my personal project](https://github.com/Jamman65/Game-Dev-Portfolio/tree/main/C%23%20Scripts)
 
 ### [Knights & Nightmares Personal Project](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Projects#personal-project-knights--nightmares)
 
