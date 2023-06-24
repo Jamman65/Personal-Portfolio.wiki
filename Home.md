@@ -10,7 +10,6 @@ Welcome to my Game Development Portfolio, my name is James and I have just finis
 * Unity/Unreal experience
 * Project management skills learned from my personal and team projects.
 * My Own personal project (Knights & Nightmares) which shows off all of my game development skills
-* Game Engine Development
 * Data Structures & Algorithms (C++) 
 
 
