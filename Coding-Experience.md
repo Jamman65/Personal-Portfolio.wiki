@@ -44,7 +44,7 @@ I have designed and developed several different web development projects using J
 
 Within this screenshot, users can see all of their much-needed messages, stories, and posts, edit their profile and scroll through all of their friends' posts. Each message and story can be viewed within the framework as well as any notifications that the user receives. The user can also change the theme of the website to meet their preference such as changing the colour of the text, background or font size. 
 
-### [Link to all of the files for Social Media Website(HTML,CSS,JavaScript)](https://github.com/Jamman65/Game-Dev-Portfolio/tree/main/C%23%20Scripts)
+### [Link to all of the files for Social Media Website(HTML,CSS,JavaScript)](https://github.com/Jamman65/Game-Dev-Portfolio/tree/ExpenseTracker/Social%20Media%20Website)
 
 
 
