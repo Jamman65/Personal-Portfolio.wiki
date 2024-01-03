@@ -37,6 +37,19 @@ Within my ASP.NET Projects, I have made sure to develop an SQL database that sto
 ![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/19b73a08-ae98-49af-9b40-8707d9e23475)
 
 
+# Web Development Experience
+I have designed and developed several different web development projects using JavaScript, HTML, CSS and React. The main project I have developed is a social media website which allows users to search through stories, check messages/notifications, and change the design/theme of the website depending on the user's preferences. This project creates a framework for a fully functioning social media website. All of the files and relevant screenshots are shown below:
+
+![Screenshot_48](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/5405d6c2-0453-487f-a527-fdbf7b78b831)
+
+Within this screenshot, users can see all of their much-needed messages, stories, and posts, edit their profile and scroll through all of their friends' posts. Each message and story can be viewed within the framework as well as any notifications that the user receives. The user can also change the theme of the website to meet their preference such as changing the colour of the text, background or font size. 
+
+### [Link to all of the files for Social Media Website(HTML,CSS,JavaScript)](https://github.com/Jamman65/Game-Dev-Portfolio/tree/main/C%23%20Scripts)
+
+
+
+
+
 
 # C# Experience(Game Development)
 Throughout the years of my university course and my own projects, I have used C# as my main language since a lot of my projects have been developed within the Unity game engine. I have successfully implemented and scripted a variety of techniques while using C# such as 
