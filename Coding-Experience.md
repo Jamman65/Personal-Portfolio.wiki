@@ -88,12 +88,7 @@ I have also created a C++ application that allows customers to register a new ac
 
 ### [C++ Projects (Retail Application and Ticket Machine)](https://github.com/Jamman65/Game-Dev-Portfolio/tree/C++-Projects)
 
-### Ticket Machine Screenshots
-![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/7959e346-fba9-4d27-a0ff-1d32231820e9)
 
-
-
-![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/f2bbbeb2-75bb-44b6-a50f-b9282436fbef)
 
 
 
