@@ -11,7 +11,7 @@ Over the course of my software development experience, I have developed a number
 
 This project has been created using ASP.NET development within Visual Studio as well as utilising my HTML and CSS experience to create a fully-fledged expense tracker for users. All of the data that is created within the categories and transactions are stored within an SQL Database and updates the application accordingly. 
 
-### [Expense Tracker ASP.Net App Files](https://github.com/Jamman65/Game-Dev-Portfolio/tree/main/ExpenseTrackerJO/ExpenseTrackerApp/Expense%20Tracker)
+### [Expense Tracker ASP.Net App Files](https://github.com/Jamman65/Game-Dev-Portfolio/tree/ExpenseTracker)
 
 ![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/3967147d-a851-4a24-ac53-f99ab5e7dbae)
 
