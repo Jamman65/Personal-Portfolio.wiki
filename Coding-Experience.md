@@ -95,16 +95,6 @@ I have also created a C++ application that allows customers to register a new ac
 
 ![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/f2bbbeb2-75bb-44b6-a50f-b9282436fbef)
 
-### Retail Application Screenshots
-
-![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/5ebbcd63-0ca3-47cc-b7a5-5c0a07ba9ea2)
-
-![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/c524b74d-e36e-46ae-9c22-19febbb4f079)
-
-![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/17b2de90-80c0-49b8-bca7-9a3ee9b01e60)
-
-![image](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/32620e99-99c7-49ab-b196-f31817999c80)
-
 
 
 
