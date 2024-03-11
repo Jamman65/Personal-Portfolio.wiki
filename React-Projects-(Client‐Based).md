@@ -37,3 +37,15 @@ I have successfully completed a client project by developing a Cryptocurrency Tr
 ![Screenshot_61](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/ca11811f-6637-495a-9506-c214f886afd8)
 
 ![Screenshot_62](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/624b6b18-8811-4224-a856-89524deeb245)
+
+
+# Job Searching Application 
+
+I have proficiently designed and developed a job-searching application that allows users to view the most popular jobs online, nearby jobs, view all the details about a specific job and apply to their chosen jobs. This project was created for a client using the following development tools:
+
+
+***
+
+
+
+
