@@ -22,3 +22,18 @@ I have successfully completed a client project by developing a Cryptocurrency Tr
 
 
 *  Prioritised user experience by providing a visually appealing and informative application which enlightens users with a deeper understanding of cryptocurrencies and market trends.
+
+***
+
+# Cryptocurrency Tracker Screenshots 
+
+![Screenshot_58](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/6420aec9-e1d5-4e6d-96c5-ace5ab662537)
+
+![Screenshot_59](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/279af901-d7a1-4715-b616-881a2485d68a)
+
+
+![Screenshot_60](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/3bd976ef-774e-4ff6-963e-0c23f5105c98)
+
+![Screenshot_61](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/ca11811f-6637-495a-9506-c214f886afd8)
+
+![Screenshot_62](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/624b6b18-8811-4224-a856-89524deeb245)
