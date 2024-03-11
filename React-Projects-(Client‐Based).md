@@ -46,6 +46,40 @@ I have proficiently designed and developed a job-searching application that allo
 
 ***
 
+**React Native, JavaScript, RapidAPI, Expo, Android, CSS, Visual Studio Code**
+
+*  Developed a Job-searching application that allows users to view any jobs that are tailored to them based on their search term within the application
+
+
+*  Implemented a dynamic details page for each job listing within the application which shows the relevant details gathered from the API to the user
+
+
+*  Created a separate page which shows the user's nearby jobs based on their location gathered from the job-searching API
+
+*  Utilised RapidAPI, JSearchAPI and Redux Toolkit to gather real-time information about job listings based on the user's desired role
+
+
+*  Designed an intuitive user interface for each page of the application to simplify the user's job search as well as increase efficiency with seamless navigation between different pages
+
+***
+
+
+# Job Searching Application Screenshots 
+
+![Screenshot_52](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/bc582dec-f44e-4dde-a54d-553d7f9dce8a)
+
+
+
+![Screenshot_53](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/4307d514-d3b5-4e4d-9144-575914d1557d)
+
+![Screenshot_54](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/2a80bc51-6f34-40e5-9697-890948f23fb6)
+
+
+
+![Screenshot_55](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/a219d787-f8ac-4ae6-a6dc-41aef5c8edef)
+
+
+![Screenshot_56](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/44685a0c-1296-422c-84e5-5cd010b97abd)
 
 
 
