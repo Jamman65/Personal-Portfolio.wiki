@@ -1,1 +1,16 @@
 # Cryptocurrency Tracker Application
+
+
+*  Developed a comprehensive crypto application which allows users to access information on the top 10-100 cryptocurrencies such as real-time data on price, market cap, volume and price change.
+
+
+*  Implemented a dynamic news section powered by CryptocurrencyNewsAPI, delivering the latest updates directly to users with a brief view on the home page and a fully dedicated news page.
+
+
+* Dedicated page for all of the cryptocurrencies allowing users to navigate between specific cryptos and view descriptions, interactive price charts with timestamps as well as dedicated links for more information on each crypto.
+
+
+*  Utilised RapidAPI, ReduxToolkit and CoinRankingAPI to seamlessly gather and present accurate real-time information on cryptocurrencies.
+
+
+*  Prioritised user experience by providing a visually appealing and informative application which enlightens users with a deeper understanding of cryptocurrencies and market trends.
