@@ -17,8 +17,6 @@ This portfolio demonstrates all of the experience I have gained throughout my 3 
 
 ### [Coding Experience C#, ASP.NET, C++, SQL](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Coding-Experience)
 
-### [Game Development Experience](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Game-Development-Experience)
-
 ### [My Projects](https://github.com/Jamman65/Game-Dev-Portfolio/wiki/Projects)
 
 
