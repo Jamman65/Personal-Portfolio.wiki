@@ -1,5 +1,13 @@
 # Cryptocurrency Tracker Application
 
+I have successfully completed a client project by developing a Cryptocurrency Tracker Application using ReactJS. This comprehensive application offers users access to real-time data on the top 10-100 cryptocurrencies, including price, market cap, volume, and price change. The development tools used to create this project are listed below:
+
+***
+
+**ReactJS, ReduxToolkit, RapidAPI, ChartJS, JavaScript, CSS, Visual Studio Code**
+
+
+
 
 *  Developed a comprehensive crypto application which allows users to access information on the top 10-100 cryptocurrencies such as real-time data on price, market cap, volume and price change.
 
