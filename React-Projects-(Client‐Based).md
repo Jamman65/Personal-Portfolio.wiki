@@ -70,7 +70,6 @@ I have proficiently designed and developed a job-searching application that allo
 
 
 
-![Screenshot_53](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/4307d514-d3b5-4e4d-9144-575914d1557d)
 
 ![Screenshot_54](https://github.com/Jamman65/Game-Dev-Portfolio/assets/71873396/2a80bc51-6f34-40e5-9697-890948f23fb6)
 
