@@ -1,14 +1,12 @@
 # Introduction To Portfolio
 
-Welcome to my Game Development Portfolio, my name is James and I have just completed my degree in Game Development at University. I have been developing and creating my own projects for 3 years now which has provided me with a lot of valuable experience such as: 
+Welcome to my Game Development Portfolio, my name is James and I have recently achieved a First Class Degree in Game Development at Buckinghamshire New University. I have been developing and creating my own projects for 3 years now which has provided me with a lot of valuable experience such as: 
 
 * C#/C++ Scripting (3 Years)
 * Game Development (3 Years)
 * Web Development (JavaScript, HTML, CSS, React)
 * C# Asp.Net Development 
 * SQL Database Experience
-* Character Animation
-* Developing systems for AI to react realistically to the player such as Behaviour Trees and State Machines 
 * Unity/Unreal experience (3 Years)
 * Project management skills learned from my personal and team projects.
 * My Own personal project (Knights & Nightmares) which shows off all of my game development skills
