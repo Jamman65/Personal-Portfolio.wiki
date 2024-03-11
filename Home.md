@@ -4,7 +4,7 @@ Welcome to my Game Development Portfolio, my name is James and I have recently a
 
 * C#/C++ Scripting (3 Years)
 * Game Development (3 Years)
-* Web Development (JavaScript, HTML, CSS, React)
+* Web Development (JavaScript, HTML, CSS, ReactJS, React-Native)
 * C# Asp.Net Development 
 * SQL Database Experience
 * Unity/Unreal experience (3 Years)
