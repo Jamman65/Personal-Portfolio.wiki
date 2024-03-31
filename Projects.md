@@ -1,5 +1,5 @@
 # Personal Project (Knights & Nightmares)
-I am currently developing my own solo project where I have challenged myself to test and prove my skills within Unity using C# to implement and develop features such as: 
+I have developed my own solo project where I have challenged myself to test and prove my skills within Unity using C# to implement and develop features such as: 
 
 * Reactive AI Systems (State Machines)
 * Combat Systems
